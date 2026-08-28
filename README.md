@@ -9,12 +9,6 @@ UrbanCool AI is a geospatial, mobile-first web application designed to help city
 ### 3D Globe Landing View
 ![UrbanCool AI 3D Globe Landing View](docs/images/globe_view.png)
 
-### 2D Urban Heatmap & Zone Analytics
-![2D Urban Heatmap View](docs/images/heatmap_view.png)
-
-### AI Cooling Scenario Simulator
-![AI Cooling Simulator Drawer](docs/images/simulator_view.png)
-
 ---
 
 ## 🚀 Key Features
