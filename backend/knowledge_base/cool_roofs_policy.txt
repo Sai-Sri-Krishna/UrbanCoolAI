@@ -1,0 +1,31 @@
+﻿HYDERABAD COOL ROOFS POLICY GUIDE
+Telangana State Urban Development Authority (TSUDA) - 2024 Framework
+
+POLICY OVERVIEW
+Hyderabad's Cool Roofs Initiative mandates that all new commercial buildings above 500 sq. meters
+install high-albedo roofing materials with a Solar Reflectance Index (SRI) of at least 78.
+Target: retrofit 30% of existing flat rooftops in Gachibowli, Madhapur, and Kukatpally by 2026.
+
+THERMAL IMPACT
+- A cool roof with SRI >= 78 reduces rooftop surface temperature by 20-30 degrees C on peak summer days.
+- LST is reduced by 0.5-2.1 degrees C per 10% increase in cool roof coverage.
+- Electrical cooling energy savings: 15% to 40% for buildings below the retrofitted roof.
+
+APPROVED MATERIALS
+- White elastomeric coatings (Albedo ~0.85)
+- Light-coloured metal standing seam roofing (Albedo ~0.70)
+- Thermoplastic Polyolefin (TPO) membranes (Albedo ~0.80)
+- Green/living roofs (Albedo ~0.20 but adds evapotranspiration cooling)
+
+PRIORITY ZONES
+- Gachibowli: HIGHEST priority. Dense IT cluster, dark flat concrete roofs. Current Albedo: 0.15. Target: 0.65 by 2026.
+- Madhapur (HITEC City): HIGH priority. Mixed commercial-residential. LST peaks at 46C in May.
+- Kukatpally: MEDIUM priority. Retrofit funding available via TSUDA grants.
+- Secunderabad: LOW priority. Higher tree cover provides natural shading.
+
+SUBSIDY
+TSUDA offers 40% capital subsidy for cool roof retrofits on existing residential buildings
+in Gachibowli and Madhapur.
+
+MONITORING
+Thermal monitoring done via Landsat-8 and Sentinel-3 satellite imagery quarterly.

@@ -1,0 +1,31 @@
+﻿URBAN GREENING GUIDELINES FOR HYDERABAD
+Telangana Green Mission and GHMC Urban Forestry Department - 2024 Edition
+
+NDVI AND URBAN HEAT
+NDVI (Normalized Difference Vegetation Index) ranges from -1 to +1.
+Urban Hyderabad NDVI in dense tech corridors: 0.1-0.25.
+A 10% increase in urban vegetation cover (NDVI improvement ~0.05) reduces LST by 0.8-1.5 degrees C.
+
+INTERVENTIONS
+Street Tree Planting: Native species - Pongamia (Karanj), Neem, Rain Tree.
+Target: 1 tree per 8 meters of road frontage in Gachibowli IT corridor by 2025.
+Expected canopy cover after 5 years: 18% (from current 8%).
+
+Rooftop Gardens: Reduces indoor cooling load by 12-25%. Recommended for Madhapur buildings with flat roofs >200 sqm.
+
+Urban Parks: Extending Durgam Cheruvu green belt southward toward Gachibowli
+reduces surrounding 500m radius LST by 1.2-1.8 degrees C (ISRO 2022 thermal models).
+
+NDVI-LST REGRESSION (IIT Hyderabad 2023)
+LST (C) = 47.3 - (12.8 x NDVI) + (0.4 x Building_Density%)
+Validated against MODIS satellite data for Hyderabad 2018-2023.
+
+ZONE TARGETS
+- Gachibowli: NDVI from 0.12 to 0.30 by 2026 via mandatory IT park licensing.
+- Madhapur: 25% green cover in public spaces (current: 11%).
+- Kukatpally: Urban orchard model with fruit-bearing native species.
+
+WATER BODY RESTORATION
+Hyderabad has 130+ lakes (Cheruvus). Many are encroached.
+Restoring Yousufguda lake (near Madhapur) by 10 ha would cool surrounding 1 km radius by ~0.9 degrees C.
+Durgam Cheruvu (Gachibowli) is a critical natural heat sink requiring buffer zone protection.

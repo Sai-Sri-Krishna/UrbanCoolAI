@@ -1,0 +1,45 @@
+﻿URBAN HEAT ISLAND MITIGATION: PHYSICS AND SCIENCE REFERENCE
+UrbanCool AI Knowledge Base - Technical Reference
+
+THE UHI EFFECT
+Urban areas experience higher temperatures than rural surroundings due to:
+- Dark impervious surfaces (asphalt, concrete) absorbing solar radiation (low albedo 0.05-0.20).
+- Reduced evapotranspiration due to lack of vegetation.
+- Anthropogenic heat from vehicles, AC exhaust, industrial processes.
+- Urban canyon geometry trapping longwave radiation between buildings.
+Hyderabad UHI intensity peaks at 4-7 degrees C above surrounding rural areas during May-June.
+
+PHYSICS-INFORMED LST MODEL
+UrbanCool AI uses this regression to estimate LST change:
+Delta_T_LST = -(a x Delta_NDVI_cover%) - (b x Delta_Albedo%) - (c x Delta_Water_area%)
+
+Hyderabad semi-arid climate coefficients:
+  a = 0.08  (vegetation cooling: 0.08 C per 1% NDVI cover increase)
+  b = 0.05  (albedo cooling: 0.05 C per 1% cool roof area increase)
+  c = 0.03  (water body cooling: 0.03 C per 1% water area increase)
+
+Source: MODIS LST data 2018-2023, IIT Hyderabad Urban Climate journal Vol. 48, 2023.
+
+EXAMPLE CALCULATION (Gachibowli)
+- Increase vegetation 20%:   -0.08 x 20 = -1.6 C
+- Increase cool roofs 30%:   -0.05 x 30 = -1.5 C
+- Restore water bodies 10%:  -0.03 x 10 = -0.3 C
+- TOTAL: -3.4 C (from 46.2 C to 42.8 C)
+
+EVAPORATIVE COOLING
+Latent heat of vaporization: ~2.45 MJ/kg.
+Per 1 mm/day evapotranspiration: ~28 W/m2 cooling equivalent.
+Observed LST reduction: 0.5-0.9 C per 1% additional water surface area.
+
+ALBEDO AND SOLAR REFLECTANCE
+- Dark asphalt:   Albedo = 0.05 (absorbs 95% solar energy)
+- White cool roof: Albedo = 0.80 (reflects 80%)
+- Grass/vegetation: Albedo = 0.20-0.25
+Increasing albedo from 0.15 to 0.65 (delta 0.50) reduces peak rooftop temperature by 15-25 C
+and ambient air temperature by 0.5-2 C.
+
+LST COLOR CODING IN MAP
+- LST > 45 C: Bright Red (critical heat zone)
+- LST 40-45 C: Orange (high heat zone)
+- LST 35-40 C: Yellow (moderate heat zone)
+- LST < 35 C: Green/Blue (cool zone)
