@@ -4,8 +4,6 @@ UrbanCool AI is a geospatial, mobile-first web application designed to help city
 
 ---
 
-## 📸 Application Screenshots
-
 ### 3D Globe Landing View
 ![UrbanCool AI 3D Globe Landing View](docs/images/globe_view.png)
 
